@@ -9,10 +9,11 @@ Monografía técnica sobre *Teoría del conocimiento*, orientada a estudiantes d
 El enfoque es interdisciplinar, centrado en metodologías de investigación y problemas de interés transversal, con especial atención a desarrollos teórico-conceptuales del siglo XXI en biología, física, evolución, ciencia cognitiva y genética.
 
 <details>
-  <summary style="color: rgba(128,128,128,0.75); font-weight: 600;">Mostrar portada</summary>
-
-![Imagen generada con Gemini 3.1](tc26cov.webp)
-
+  <summary><strong>Mostrar portada</strong></summary>
+  <br>
+  <p align="center">
+    <img src="tc26cov.webp" alt="Portada de Teoría del Conocimiento. Imagen generada con Gemini 3.1" width="400">
+  </p>
 </details>
 
 ---
