@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+title: Teoría del Conocimiento
+message: >-
+  Si utiliza o cita esta obra, hágalo según los datos de
+  preferred-citation, con su DOI. No cite directamente las
+  direcciones de despliegue.
+type: software
+authors:
+  - given-names: Miguel
+    family-names: Moreno-Muñoz
+    email: utilizas@gmail.com
+    affiliation: Universidad de Granada
+    orcid: 'https://orcid.org/0000-0002-0746-9587'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.10826047
+    description: DOI de Zenodo
+repository-code: 'https://github.com/utilizas/tc26'
+url: 'https://tc26.vercel.app/'
+abstract: >-
+  Monografía técnica sobre teoría del conocimiento, orientada
+  a estudiantes de 3.º y 4.º curso de Filosofía y
+  Humanidades / Ciencias Sociales. Contextualiza el
+  desarrollo de la teoría del conocimiento en interacción con
+  la ciencia y la cultura contemporánea, proporcionando la
+  base teórica para un curso posterior de epistemología
+  aplicada.
+
+
+  El enfoque es interdisciplinar, centrado en metodologías de
+  investigación y problemas de interés transversal, con
+  especial atención a desarrollos teórico-conceptuales del
+  siglo XXI en biología, física, evolución, ciencia cognitiva
+  y genética. Ocho capítulos, estudios de caso en paneles
+  plegables y un glosario de 137 entradas.
+keywords:
+  - teoría del conocimiento
+  - epistemología
+  - filosofía de la ciencia
+  - ciencia cognitiva
+  - epistemología social
+  - irracionalidad
+  - universidad y conocimiento
+license: CC-BY-NC-SA-4.0
+version: '5'
+date-released: '2026-03-11'
+preferred-citation:
+  type: book
+  title: 'Teoría del Conocimiento. Monografía técnica 2631137'
+  authors:
+    - given-names: Miguel
+      family-names: Moreno-Muñoz
+      affiliation: Universidad de Granada
+      orcid: 'https://orcid.org/0000-0002-0746-9587'
+  version: '5'
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.10826047
+  url: 'https://tc26.vercel.app/'
+  year: 2026
+  month: 3
+  languages:
+    - es
