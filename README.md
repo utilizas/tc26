@@ -80,20 +80,22 @@ Usted es libre de compartir y adaptar el material bajo las siguientes condicione
 
 ## Cita sugerida y portada
 
-> Moreno Muñoz, M. (2026). *Teoría del Conocimiento. Monografía técnica 2631137 - (v.4)*. Zenodo - CERN Research Repository. https://doi.org/10.5281/zenodo.10826047  
+> Moreno-Muñoz, M. (2026). *Teoría del conocimiento. Monografía técnica 2631137* (v.5). Zenodo. https://doi.org/10.5281/zenodo.10826047
 
-
-```plaintext
-@book{moreno2026teoria,
-  author       = {Moreno Muñoz, Miguel},
-  title        = {Teoría del Conocimiento},
-  subtitle     = {Monografía técnica 2631137 (v.4)},
-  year         = {2026},
-  publisher    = {Zenodo -- CERN Research Repository},
-  doi          = {10.5281/zenodo.10826047},
-  url          = {https://doi.org/10.5281/zenodo.10826047}
+```bibtex
+@book{morenomunoz2026teoria,
+  author    = {Moreno-Mu{\~n}oz, Miguel},
+  title     = {{Teoría del Conocimiento. Monografía técnica 2631137}},
+  edition   = {5},
+  year      = {2026},
+  month     = mar,
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.10826047},
+  url       = {https://doi.org/10.5281/zenodo.10826047}
 }
 ```
+
+También disponible mediante **Cite this repository** (generado desde `CITATION.cff`).
 
 <details>
   <summary style="color: rgba(128,128,128,0.75); font-weight: 600;">Mostrar portada</summary>
