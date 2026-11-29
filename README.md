@@ -78,21 +78,6 @@ Los recursos de edición y gestión de notas son compatibles con herramientas co
 
 ---
 
-## Licencia
-
-Esta obra está licenciada bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-
-[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-
-Usted es libre de compartir y adaptar el material bajo las siguientes condiciones:
-- **Atribución** — Debe dar crédito adecuado, proporcionar un enlace a la licencia e indicar si se realizaron cambios.
-- **NoComercial** — No puede utilizar el material con fines comerciales.
-- **CompartirIgual** — Si remezcla, transforma o crea a partir del material, debe distribuir su contribución bajo la misma licencia.
-
-© 2026 Miguel Moreno Muñoz  
-
----
-
 ## Cita sugerida
 
 > Moreno-Muñoz, M. (2026). *Teoría del conocimiento. Monografía técnica 2631137* (v.5). Zenodo. https://doi.org/10.5281/zenodo.10826047
@@ -111,3 +96,18 @@ Usted es libre de compartir y adaptar el material bajo las siguientes condicione
 ```
 
 También disponible mediante **Cite this repository** (generado desde `CITATION.cff`).
+
+---
+
+## Licencia
+
+Esta obra está licenciada bajo [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Usted es libre de compartir y adaptar el material bajo las siguientes condiciones:
+- **Atribución** — Debe dar crédito adecuado, proporcionar un enlace a la licencia e indicar si se realizaron cambios.
+- **NoComercial** — No puede utilizar el material con fines comerciales.
+- **CompartirIgual** — Si remezcla, transforma o crea a partir del material, debe distribuir su contribución bajo la misma licencia.
+
+© 2026 Miguel Moreno Muñoz  
