@@ -8,6 +8,15 @@ Monografía técnica sobre *Teoría del conocimiento*, orientada a estudiantes d
 
 El enfoque es interdisciplinar, centrado en metodologías de investigación y problemas de interés transversal, con especial atención a desarrollos teórico-conceptuales del siglo XXI en biología, física, evolución, ciencia cognitiva y genética.
 
+<details>
+  <summary style="color: rgba(128,128,128,0.75); font-weight: 600;">Mostrar portada</summary>
+
+![Imagen generada con Gemini 3.1](tc26cov.webp)
+
+</details>
+
+---
+
 ## Despliegue
 
 - **Vercel**: [https://tc26.vercel.app/](https://tc26.vercel.app/)
@@ -79,7 +88,7 @@ Usted es libre de compartir y adaptar el material bajo las siguientes condicione
 
 ---
 
-## Cita sugerida y portada
+## Cita sugerida
 
 > Moreno-Muñoz, M. (2026). *Teoría del conocimiento. Monografía técnica 2631137* (v.5). Zenodo. https://doi.org/10.5281/zenodo.10826047
 
@@ -97,10 +106,3 @@ Usted es libre de compartir y adaptar el material bajo las siguientes condicione
 ```
 
 También disponible mediante **Cite this repository** (generado desde `CITATION.cff`).
-
-<details>
-  <summary style="color: rgba(128,128,128,0.75); font-weight: 600;">Mostrar portada</summary>
-
-![Imagen generada con Gemini 3.1](tc26cov.webp)
-
-</details>
