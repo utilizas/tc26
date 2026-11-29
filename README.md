@@ -56,14 +56,19 @@ Esta versión (TC26) ha sido producida con [Quarto](https://quarto.org/) como en
 
 La configuración del proyecto se gestiona mediante `_quarto.yml`. El renderizado genera los archivos HTML estáticos en el directorio de salida.
 
-### Despliegue en Vercel y Netlify
+---
 
-El repositorio se importa directamente en ambas plataformas:
+### Despliegue en Vercel, Netlify y GitHub Pages
+
+El repositorio se publica directamente en las tres plataformas:
 
 - **Vercel**: importación del repositorio GitHub con el `index.html` en la carpeta principal. Despliegue automático en cada push.
 - **Netlify**: configuración análoga, con despliegue continuo desde la misma rama.
+- **GitHub Pages**: publicación desde la rama `main` (carpeta raíz), con actualización automática en cada push.
 
-No se requiere build step en ninguna de las dos plataformas, ya que el repositorio contiene los archivos HTML pre-renderizados por Quarto.
+No se requiere build step en ninguna de las tres plataformas, ya que el repositorio contiene los archivos HTML pre-renderizados por Quarto.
+
+---
 
 ### Herramientas de búsqueda y asistencia
 
