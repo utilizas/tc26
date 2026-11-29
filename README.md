@@ -11,7 +11,7 @@ El enfoque es interdisciplinar, centrado en metodologías de investigación y pr
 <details>
   <summary><strong>Mostrar portada</strong></summary>
   <br>
-  <p align="center">
+  <p align="left">
     <img src="tc26cov.webp" alt="Portada de Teoría del Conocimiento. Imagen generada con Gemini 3.1" width="400">
   </p>
 </details>
