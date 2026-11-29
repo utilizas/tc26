@@ -12,6 +12,7 @@ El enfoque es interdisciplinar, centrado en metodologías de investigación y pr
 
 - **Vercel**: [https://tc26.vercel.app/](https://tc26.vercel.app/)
 - **Netlify**: [https://tc26.netlify.app/](https://tc26.netlify.app/)
+- **GitHub Pages**: [https://utilizas.github.io/tc26/](https://utilizas.github.io/tc26/)
 
 ---
 
